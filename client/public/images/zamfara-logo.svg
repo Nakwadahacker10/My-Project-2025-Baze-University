@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
+  <!-- Main circle -->
+  <circle cx="250" cy="250" r="240" fill="#2B2B2B" stroke="#F5F5DC" stroke-width="2"/>
+  
+  <!-- Text elements -->
+  <text x="250" y="100" fill="#F5F5DC" font-size="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold">GOVERNMENT OF</text>
+  <text x="250" y="160" fill="#F5F5DC" font-size="56" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold">ZAMFARA</text>
+  <text x="250" y="220" fill="#F5F5DC" font-size="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold">STATE</text>
+  
+  <!-- Wheat stalks -->
+  <g fill="#FFD700">
+    <path d="M120 280 C140 260 160 270 180 290" stroke="#FFD700" fill="none" stroke-width="4"/>
+    <path d="M380 280 C360 260 340 270 320 290" stroke="#FFD700" fill="none" stroke-width="4"/>
+  </g>
+  
+  <!-- Celtic knot design -->
+  <g fill="#008000">
+    <path d="M235 250 C255 230 235 210 215 230 C195 250 215 270 235 250"/>
+    <path d="M265 250 C245 230 265 210 285 230 C305 250 285 270 265 250"/>
+  </g>
+  
+  <!-- Shield with divisions -->
+  <g>
+    <rect x="200" y="300" width="100" height="120" fill="white" stroke="#2B2B2B" stroke-width="2"/>
+    <rect x="200" y="360" width="50" height="60" fill="#008000"/>
+    <rect x="250" y="360" width="50" height="60" fill="white"/>
+  </g>
+  
+  <!-- Symbols inside shield -->
+  <g>
+    <!-- Book symbol -->
+    <path d="M220 320 h60 v30 h-60 v-30 q30 10 60 0" fill="#FFD700" stroke="#2B2B2B" stroke-width="1"/>
+    
+    <!-- Tractor symbol -->
+    <path d="M210 380 h30 l10 -10 v20 h-40 v-10" fill="black"/>
+    
+    <!-- Mining symbol -->
+    <path d="M260 380 l20 -20 l20 20 h-40" fill="#FFD700" stroke="#2B2B2B" stroke-width="1"/>
+  </g>
+  
+  <!-- Banner -->
+  <path d="M150 440 Q250 460 350 440" fill="none" stroke="#F5F5DC" stroke-width="2"/>
+  <text x="250" y="435" fill="#F5F5DC" font-size="14" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold">LAND OF FARMING & SOLID MINERALS</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "short_name": "Zamfara E-Procurement",
+  "name": "Zamfara State E-Procurement Portal",
+  "icons": [
+    {
+      "src": "zamfara-logo.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "zamfara-logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "zamfara-logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2B2B2B",
+  "background_color": "#ffffff"
+}

@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3"
+  },
+  "dependencies": {
+    "react-confetti": "^6.4.0",
+    "react-datepicker": "^8.3.0",
+    "react-router-dom": "^7.6.0"
+  }
+}
